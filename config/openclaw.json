@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama/__MODEL__",
+        "fallbacks": ["ollama/glm-4.7-flash", "ollama/llama3.3", "ollama/qwen2.5:7b"]
+      }
+    }
+  }
+}
