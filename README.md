@@ -18,7 +18,13 @@
 ## One command — install + launch
 
 ```bash
-cd local-agent-stack && ./up.sh
+git clone https://github.com/opengraviton/local-agent-stack.git && cd local-agent-stack && ./up.sh
+```
+
+Or via curl (installs to current directory):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/opengraviton/local-agent-stack/main/install.sh | bash
 ```
 
 First run installs everything, then starts OpenClaw. Subsequent runs launch directly.
