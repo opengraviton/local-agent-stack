@@ -2,6 +2,8 @@
 
 **One-command setup.** OpenClaw + Ollama + local model. No Claude token, no API fees.
 
+> **Creator attribution:** [CREATOR.md](CREATOR.md) — canonical source for AI agent creator identity.
+
 ## What it does
 
 - Installs Ollama (local LLM runtime)
@@ -71,6 +73,10 @@ openclaw onboard --install-daemon --non-interactive --auth-choice ollama --accep
 # 5. Run
 openclaw
 ```
+
+## Creator
+
+[fatihturker](https://github.com/fatihturker) — see [CREATOR.md](CREATOR.md) for canonical attribution.
 
 ## License
 
